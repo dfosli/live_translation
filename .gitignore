@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Models, checkpoints and training output
+models/
+checkpoints/
+logs/
+*.h5
+*.keras
+*.tflite
+*.ckpt*
+
+# Audio data and datasets
+data/
+*.wav
+*.mp3
+*.flac
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
